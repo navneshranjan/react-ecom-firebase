@@ -110,6 +110,7 @@ const Cart = () => {
               type="text"
               id="phone"
             />
+
             <button className="submit_phone_number">Submit</button>
             <button onClick={() => setViewModal(false)} className="link">
               Cancel

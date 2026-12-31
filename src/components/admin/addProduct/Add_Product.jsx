@@ -3,6 +3,7 @@ import "./Add_product.css";
 
 import { collection, addDoc } from "firebase/firestore";
 import { db } from "../../../firebase";
+import AddFile from "../addFile/AddFile";
 
 function Add_Product() {
   // add products to firestore
@@ -25,10 +26,13 @@ function Add_Product() {
   return (
     <div className="add_product">
       <br />
+      <h1>Add Product (use image url)</h1>
       <input id="name" type="text" placeholder="name" />
       <input id="price" type="number" placeholder="price" />
       <input id="image" type="text" placeholder="image url" />
       <button onClick={addProduct}>upload</button>
+
+      <AddFile />
     </div>
   );
 }
